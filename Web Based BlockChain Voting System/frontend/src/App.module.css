@@ -1,0 +1,46 @@
+/* src/App.module.css */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  background-color: #2c3e50; /* Dark blue/grey */
+  padding: 15px 5%; /* Use percentage for some responsiveness */
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navLinks a {
+  color: white;
+  margin-right: 20px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navLinks a:hover {
+  color: #3498db; /* Primary blue on hover */
+  text-decoration: none;
+}
+
+.navLinks a.active { /* You might not use this class, but good to have */
+  color: #3498db;
+  font-weight: bold;
+}
+
+.accountInfo p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.mainContent {
+  flex-grow: 1; /* Allows content to take up available space */
+  padding: 20px 5%; /* Use percentage for some responsiveness */
+  max-width: 1200px; /* Max content width */
+  width: 100%;
+  margin: 0 auto; /* Center content area */
+}
